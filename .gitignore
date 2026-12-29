@@ -1,0 +1,42 @@
+# Local environments and downloaded tools
+.venv/
+venv/
+.tools/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Credentials and local state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+.git-credentials
+credentials.json
+secrets.json
+auth.json
+token.json
+.agregat-ai/
+*.sqlite*
+*.db
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
